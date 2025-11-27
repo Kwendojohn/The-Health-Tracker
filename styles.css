@@ -1,0 +1,133 @@
+body {
+    font-family: 'Merriweather', serif;
+    background: linear-gradient(to bottom, #e6f0ff, #ffffff);
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(to right, #0044cc, #0066ff);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.login-signup {
+    margin-left: auto;
+}
+
+.services-button-container {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.btn {
+    background: #0044cc;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.hero-text h2 {
+    font-size: 3em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.hero-image img {
+    max-width: 400px;
+    border-radius: 10px;
+    
+}
+
+.faq {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+.faq-question {
+    cursor: pointer;
+    font-weight: bold;
+    padding: 5px;
+    background: lightskyblue;
+    color: white;
+    border-radius: 10px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.faq-answer {
+    display: none;
+    padding: 10px;
+}
+
+.faq-answer img {
+    max-width: 100px;
+    display: block;
+    margin: auto;
+}
+
+.services-section {
+    background: #f8f9fa;
+    padding: 30px;
+    text-align: center;
+}
+
+.dropdown-menu {
+    list-style: none;
+    padding: 0;
+}
+
+.dropdown-menu li a {
+    text-decoration: none;
+    color: #1815d9;
+    font-weight: bold;
+}
+
+footer {
+    background: #0044cc;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Tracking System</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script defer src="scripts/script.js"></script>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <h1>Health Tracking & Diagnosis</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="tracking form.html">Track Health</a></li>
+                    <li><a href="results.html">Results</a></li>
+                    <li class="login-signup"><a href="login.html">Login</a></li>
+                    <li class="login-signup"><a href="sign up.html">Sign Up</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="services-button-container">
+            <a href="#services" class="btn">Our Services</a>
+        </div>
+    </header>
+    
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <h2 class="fancy-text">
+                    Let's <br>
+                    Help You <br>
+                    Monitor <br>
+                    Your Health <br>
+                    Today
+                </h2>
+                <p>Monitor your health metrics and receive simple diagnostic insights.</p>
+                <a href="form.html" class="btn">Start Tracking</a>
+            </div>
+            <div class="hero-image">
+                <img src="uploads/1.jpeg" alt="Doctor Illustration">
+            </div>
+        </section>
+
+        <section class="faq">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    What are the common symptoms we check? <span class="plus">+</span>
+                </div>
+                <div class="faq-answer">
+                    <img src="uploads/3.jpeg" alt="Health Symptoms">
+                    We analyze common symptoms such as fever, headache, and fatigue to provide possible diagnoses or recommend medical consultation.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    How much does a diagnosis cost? <span class="plus">+</span>
+                </div>
+                <div class="faq-answer">
+                    <img src="uploads/2.jpeg" alt="Cost Information">
+                    Our basic health tracking services are free, but consultation with a specialist may have additional costs depending on the provider.
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section id="services" class="services-section">
+        <h2>Services</h2>
+        <img src="uploads/3.jpeg" alt="Health symptoms">
+        <ul class="dropdown-menu">
+            <li><a href="#">What We Treat</a></li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>Contact Us | Privacy Policy | Terms of Service</p>
+    </footer>
+</body>
+</html>

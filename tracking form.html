@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Health - Health Tracking System</title>
+    <link rel="stylesheet" href="css/tracking styles.css">
+    <script defer src="js/track_health.js"></script>
+</head>
+<body>
+    <div class="form-wrapper">
+        <div class="form-container">
+            <h2>Track Your Health</h2>
+            <form id="healthForm">
+                <label for="weight">Weight (kg):</label>
+                <input type="number" id="weight" name="weight" required>
+
+                <label for="bloodPressure">Blood Pressure (mmHg):</label>
+                <input type="text" id="bloodPressure" name="bloodPressure" placeholder="e.g. 120/80" required>
+
+                <label for="heartRate">Heart Rate (bpm):</label>
+                <input type="number" id="heartRate" name="heartRate" required>
+
+                <label for="symptoms">Describe your symptoms:</label>
+                <textarea id="symptoms" name="symptoms" rows="4" placeholder="Describe any symptoms you're experiencing..."></textarea>
+                
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+        <div class="video-container">
+            <video autoplay loop muted>
+                <source src="uploads/video 1.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+    </div>
+</body>
+</html>

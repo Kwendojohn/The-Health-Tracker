@@ -1,0 +1,69 @@
+body {
+    font-family: Arial, sans-serif;
+    background: url('../uploads/11.jpeg') no-repeat center center fixed;
+    background-size: cover;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.report-wrapper {
+    width: 60%;
+    background: rgba(255, 255, 255, 0.8); /* Semi-transparent white */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(2px); /* Adds a slight blur effect */
+}
+
+
+.report-container {
+    text-align: center;
+}
+
+h2, h3 {
+    color: #2c3e50;
+}
+
+.report-content {
+    text-align: left;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 5px;
+    background: #ecf0f1;
+}
+
+p {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+button {
+    background: #2980b9;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background: #1f6690;
+}
+
+.video-container {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.video-container video {
+    width: 100%;
+    max-width: 250px;
+    border-radius: 10px;
+}
+
